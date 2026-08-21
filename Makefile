@@ -580,8 +580,8 @@ haveno-daemon-mainnet:
 		--appName=Haveno \
 		--apiPassword=apitest \
 		--apiPort=1201 \
-		--useNativeXmrWallet=false \
-		--ignoreLocalXmrNode=false \
+		--useNativeXmrWallet=true \
+		--ignoreLocalXmrNode=true \
 
 haveno-desktop-mainnet:
 	./haveno-desktop$(APP_EXT) \
@@ -591,7 +591,7 @@ haveno-desktop-mainnet:
 		--nodePort=9999 \
 		--appName=Haveno \
 		--apiPort=1201 \
-		--ignoreLocalXmrNode=false \
+		--ignoreLocalXmrNode=true \
 
 # expose the mainnet daemon API to grpc-web clients at http://localhost:8080
 envoy-mainnet:
@@ -608,8 +608,8 @@ user1-daemon-mainnet:
 		--apiPassword=apitest \
 		--apiPort=1202 \
 		--passwordRequired=false \
-		--useNativeXmrWallet=false \
-		--ignoreLocalXmrNode=false \
+		--useNativeXmrWallet=true \
+		--ignoreLocalXmrNode=true \
 
 user1-desktop-mainnet:
 	./haveno-desktop$(APP_EXT) \
@@ -619,7 +619,7 @@ user1-desktop-mainnet:
 		--nodePort=9999 \
 		--appName=haveno-XMR_MAINNET_user1 \
 		--apiPort=1202 \
-		--ignoreLocalXmrNode=false \
+		--ignoreLocalXmrNode=true \
 
 user2-daemon-mainnet:
 	./haveno-daemon$(APP_EXT) \
@@ -631,8 +631,8 @@ user2-daemon-mainnet:
 		--apiPassword=apitest \
 		--apiPort=1203 \
 		--passwordRequired=false \
-		--useNativeXmrWallet=false \
-		--ignoreLocalXmrNode=false \
+		--useNativeXmrWallet=true \
+		--ignoreLocalXmrNode=true \
 
 user2-desktop-mainnet:
 	./haveno-desktop$(APP_EXT) \
@@ -642,7 +642,7 @@ user2-desktop-mainnet:
 		--nodePort=9999 \
 		--appName=haveno-XMR_MAINNET_user2 \
 		--apiPort=1203 \
-		--ignoreLocalXmrNode=false \
+		--ignoreLocalXmrNode=true \
 
 user3-desktop-mainnet:
 	./haveno-desktop$(APP_EXT) \
@@ -652,7 +652,7 @@ user3-desktop-mainnet:
 		--nodePort=9999 \
 		--appName=haveno-XMR_MAINNET_user3 \
 		--apiPort=1204 \
-		--ignoreLocalXmrNode=false \
+		--ignoreLocalXmrNode=true \
 
 buyer-wallet-mainnet:
 	./.localnet/monero-wallet-rpc \
